@@ -1,0 +1,11 @@
+# artigo (contém e-mails dos integrantes) e versões antigas ficam fora do repositório
+*.tex
+*.pdf
+!figuras/*.pdf
+versao_14_paginas/
+# ambiente e temporários
+.venv/
+__pycache__/
+*.aux
+*.log
+.DS_Store
