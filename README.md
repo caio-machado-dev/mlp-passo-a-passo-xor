@@ -47,6 +47,6 @@ Apple M5, macOS 27.2.1, Python 3.14.10, NumPy 2.3.5, scikit-learn 1.8.0, Matplot
 ## Autores
 
 Antonio Henrique Souza De Oliveira, Caio Santos Machado Terto, João Vitor Mendonça Santana,
-João Pedro De Oliveira Guimarães, Nycolas Davi Gomes Ribeiro e Yago Santana.
+João Pedro De Oliveira Guimarães, Nycolas Davi Gomes Ribeiro e Yago Santana Costa.
 
 Professor: Sérgio Roberto Santos Santana.
